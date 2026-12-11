@@ -58,16 +58,15 @@ export GH_TELEMETRY=false
 export DO_NOT_TRACK=true
 export SBX_NO_TELEMETRY=1
 export TFENV_CONFIG_DIR="$HOME/.tfenv"
+export NVM_DIR="$(brew --prefix nvm)"
 
 case "$(uname -s)" in
   "Darwin")
     export SSH_AUTH_SOCK="${HOME}/Library/Containers/com.maxgoedjen.Secretive.SecretAgent/Data/socket.ssh"
     export AWS_VAULT_BACKEND="keychain"
     export DOCKER_HOST="unix://${HOME}/.colima/docker.sock"
-    export NVM_DIR="$(brew --prefix nvm)"
     ;;
   "Linux")
-    export NVM_DIR="${HOME}/.nvm"
     bindkey '^[[1;3D' backward-word
     bindkey '^[[1;3C' forward-word
     ;;
