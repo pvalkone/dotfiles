@@ -1,6 +1,6 @@
 background-opacity = 0.9
 background-opacity-cells = true
-background-blur-radius = 20
+background-blur = 10
 window-save-state = always
 quit-after-last-window-closed = true
 mouse-hide-while-typing = true
