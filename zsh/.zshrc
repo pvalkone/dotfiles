@@ -56,7 +56,7 @@ export GH_TELEMETRY=false
 export DO_NOT_TRACK=true
 export SBX_NO_TELEMETRY=1
 export TFENV_CONFIG_DIR="$HOME/.tfenv"
-export NVM_DIR="$(brew --prefix nvm)"
+export NVM_DIR="${HOME}/.nvm"
 
 case "$(uname -s)" in
   "Darwin")
@@ -108,8 +108,8 @@ if [ $(binary_exists "pyenv-virtualenv-init") -eq 0 ]; then
 fi
 
 if [ -n "${NVM_DIR}" ]; then
-  [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
-  [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
+  [ -s "$(brew --prefix nvm)/nvm.sh" ] && \. "$(brew --prefix nvm)/nvm.sh"
+  [ -s "$(brew --prefix nvm)/etc/bash_completion.d/nvm" ] && \. "$(brew --prefix nvm)/etc/bash_completion.d/nvm"
 
   autoload -U add-zsh-hook
   load-nvmrc() {
