@@ -1,4 +1,31 @@
 {
   "$schema": "https://opencode.ai/config.json",
-  "plugin": []
+  "plugin": [],
+  "enabled_providers": ["ollama-local", "ollama-cloud"],
+  "provider": {
+    "ollama-local": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama (local)",
+      "options": {
+        "baseURL": "http://localhost:11434/v1"
+      },
+      "models": {
+        "qwen4": {
+          "name": "qwen4:latest"
+        }
+      }
+    },
+    "ollama-cloud": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Ollama (cloud)",
+      "options": {
+        "baseURL": "https://ollama.com/v1"
+      },
+      "models": {
+        "glm-5.4:cloud": {
+          "name": "glm-5.4:cloud"
+        }
+      }
+    }
+  }
 }
