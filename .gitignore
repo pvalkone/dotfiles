@@ -25,3 +25,4 @@ opencode/.config/opencode/*
 !opencode/.config/opencode/opencode.jsonc
 !opencode/.config/opencode/profiles
 !opencode/.config/opencode/profiles/default/
+opencode/.config/opencode/profiles/default/service.json
