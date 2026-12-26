@@ -1,13 +1,4 @@
 {
 	"$schema": "https://ocx.kdco.dev/schemas/profile.json",
-	"registries": {},
-	"renameWindow": false,
-	"exclude": [
-		"**/CLAUDE.md",
-		"**/CONTEXT.md",
-		"**/.opencode/**",
-		"**/opencode.jsonc",
-		"**/opencode.json"
-	],
-	"include": []
+	"renameWindow": false
 }
