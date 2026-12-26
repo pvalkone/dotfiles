@@ -1,4 +1,5 @@
 {
 	"$schema": "https://ocx.kdco.dev/schemas/profile.json",
-	"renameWindow": false
+	"renameWindow": false,
+	"include": ["**/CLAUDE.md"]
 }
