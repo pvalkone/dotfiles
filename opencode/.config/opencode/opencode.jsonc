@@ -11,7 +11,11 @@
       },
       "models": {
         "qwen4": {
-          "name": "qwen4:latest"
+          "name": "qwen4:latest",
+          "limit": {
+            "context": 131072,
+            "output": 32000
+          }
         }
       }
     },
