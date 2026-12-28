@@ -1,0 +1,13 @@
+[Unit]
+Description=Ollama
+
+[Service]
+ExecStart=/home/linuxbrew/.linuxbrew/bin/ollama serve
+Environment=OLLAMA_CONTEXT_LENGTH=32768
+Environment=OLLAMA_FLASH_ATTENTION=1
+Environment=OLLAMA_KV_CACHE_TYPE=q8_0
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=default.target
