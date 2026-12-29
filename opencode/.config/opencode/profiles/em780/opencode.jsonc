@@ -20,8 +20,8 @@
             "output": 8192
           }
         },
-        "ornith-1.5:9b": {
-          "name": "ornith-1.5:9b",
+        "ornith-1.5:9b-gpu": {
+          "name": "ornith-1.5:9b-gpu",
           "limit": {
             "context": 32768,
             "output": 8192
