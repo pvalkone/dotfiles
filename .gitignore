@@ -13,6 +13,7 @@ ranger/.config/ranger/tagged
 sbt/.sbt/0.13/plugins/project/
 sbt/.sbt/0.13/plugins/target/
 ssh/.ssh/authorized_keys
+ssh/.ssh/config.local
 ssh/.ssh/id_*
 ssh/.ssh/known_hosts
 zsh/.zshrc.local
