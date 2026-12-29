@@ -1,161 +1,18 @@
-theme = "gruvbox"
-
-[style]
-mode = "nerd_font"
+version = 2
+palette = "gruvbox"
+skin = "plain"
+glyphs = "nerd"
 separator = " | "
 
-[[segments]]
-id = "model"
-enabled = true
-
-[segments.icon]
-plain = "🤖"
-nerd_font = ""
-
-[segments.colors.icon]
-c256 = 208
-
-[segments.colors.text]
-c256 = 208
-
-[segments.styles]
-text_bold = true
-
-[segments.options]
-
-[[segments]]
-id = "directory"
-enabled = true
-
-[segments.icon]
-plain = "📁"
-nerd_font = "󰉋"
-
-[segments.colors.icon]
-c256 = 142
-
-[segments.colors.text]
-c256 = 142
-
-[segments.styles]
-text_bold = true
-
-[segments.options]
-
-[[segments]]
-id = "git"
-enabled = true
-
-[segments.icon]
-plain = "🌿"
-nerd_font = "󰊢"
-
-[segments.colors.icon]
-c256 = 109
-
-[segments.colors.text]
-c256 = 109
-
-[segments.styles]
-text_bold = true
-
-[segments.options]
-show_sha = false
-
-[[segments]]
-id = "context_window"
-enabled = true
-
-[segments.icon]
-plain = "⚡️"
-nerd_font = ""
-
-[segments.colors.icon]
-c16 = 5
-
-[segments.colors.text]
-c16 = 5
-
-[segments.styles]
-text_bold = true
-
-[segments.options]
-
-[[segments]]
-id = "usage"
-enabled = true
-
-[segments.icon]
-plain = "📊"
-nerd_font = "󰪞"
-
-[segments.colors.icon]
-c16 = 14
-
-[segments.colors.text]
-c16 = 14
-
-[segments.styles]
-text_bold = false
-
-[segments.options]
-timeout = 2
-api_base_url = "https://api.anthropic.com"
-cache_duration = 180
-
-[[segments]]
-id = "cost"
-enabled = true
-
-[segments.icon]
-plain = "💰"
-nerd_font = ""
-
-[segments.colors.icon]
-c256 = 214
-
-[segments.colors.text]
-c256 = 214
-
-[segments.styles]
-text_bold = true
-
-[segments.options]
-
-[[segments]]
-id = "session"
-enabled = true
-
-[segments.icon]
-plain = "⏱️"
-nerd_font = "󱦻"
-
-[segments.colors.icon]
-c256 = 142
-
-[segments.colors.text]
-c256 = 142
-
-[segments.styles]
-text_bold = true
-
-[segments.options]
-
-[[segments]]
-id = "output_style"
-enabled = false
-
-[segments.icon]
-plain = "🎯"
-nerd_font = "󱋵"
-
-[segments.colors.icon]
-c256 = 109
-
-[segments.colors.text]
-c256 = 109
-
-[segments.styles]
-text_bold = true
-
-[segments.options]
+[[line]]
+left = [
+  { metric = "model", color = "256:208" },
+  { metric = "dir", color = "256:142" },
+  { metric = "git", color = "256:109" },
+  { metric = "context", widget = "text", color = "16:5", format = "{pct}%[ · {tokens} tokens]" },
+  { metric = "quota.5h", widget = "text", color = "16:14" },
+  { metric = "cost", color = "256:214" },
+  { metric = "duration", color = "256:142" },
+  "lines",
+]
+right = ["update"]

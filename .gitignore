@@ -27,3 +27,8 @@ opencode/.config/opencode/*
 !opencode/.config/opencode/profiles
 !opencode/.config/opencode/profiles/default/
 opencode/.config/opencode/profiles/*/service.json
+claude-code/.claude/ccline/*
+!claude-code/.claude/ccline/config.toml
+!claude-code/.claude/ccline/models.toml
+!claude-code/.claude/ccline/palettes/
+!claude-code/.claude/ccline/presets/
