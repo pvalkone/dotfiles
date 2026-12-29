@@ -18,6 +18,7 @@ idle_cmd="${name}_idle"
 load_rc_config $name
 : "${hdd_power_management_drives=""}"
 : "${hdd_power_management_idle_state="idle_b"}"
+: "${hdd_power_management_standby_timer="1800"}"
 
 extra_commands="status idle"
 status_cmd="${name}_status"
@@ -50,8 +51,8 @@ hdd_power_management_start() {
     printf "Enabling EPC for %s... " "$d"
     camcontrol_cmd "epc $d -c enable"
 
-    printf "Disabling standby_z for %s... " "$d"
-    camcontrol_cmd "epc $d -c state -d -p standby_z"
+    printf "Setting standby_z timer to %d seconds for %s... " "$hdd_power_management_standby_timer" "$d"
+    camcontrol_cmd "epc $d -c timer -e -T $hdd_power_management_standby_timer -p standby_z"
 
     timer=600
     printf "Setting idle_b timer to %d seconds for %s... " "$timer" "$d"
