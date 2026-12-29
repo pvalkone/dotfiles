@@ -11,5 +11,12 @@
     "type": "command", 
     "command": "~/.claude/ccline/ccline",
     "padding": 0
+  },
+  "model": "opus",
+  "theme": "auto",
+  "modelSettings": {
+    "claude-opus-5-6": {
+      "effortLevel": "high"
+    }
   }
 }
