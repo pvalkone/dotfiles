@@ -24,8 +24,11 @@ continue-cli/.continue/*
 !continue-cli/.continue/config.yaml
 opencode/.config/opencode/*
 !opencode/.config/opencode/opencode.jsonc
-!opencode/.config/opencode/profiles
+!opencode/.config/opencode/profiles/
+opencode/.config/opencode/profiles/*
 !opencode/.config/opencode/profiles/default/
+!opencode/.config/opencode/profiles/em780/
+!opencode/.config/opencode/profiles/mbp/
 opencode/.config/opencode/profiles/*/service.json
 claude-code/.claude/ccline/*
 !claude-code/.claude/ccline/config.toml
