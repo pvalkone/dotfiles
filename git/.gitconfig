@@ -74,3 +74,5 @@
   prune = true
   pruneTags = true
   all = true
+[include]
+  path = ~/.gitconfig.local
